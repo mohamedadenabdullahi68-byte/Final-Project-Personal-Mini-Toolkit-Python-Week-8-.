@@ -1,0 +1,31 @@
+
+PERSONAL MINI-TOOLKIT - WEEK 8 PROJECT
+
+1. Simple Calculator
+This tool allows users to add, subtract, multiply and divide two numbers.
+Concepts: Variables, input, conditionals, arithmetic and f-strings.
+
+2. To-Do List
+This tool allows users to add, view and remove tasks.
+Concepts: Lists, loops, conditionals and user input.
+
+3. Number Guessing Game
+This tool allows users to guess a secret number until they get it correct.
+Concepts: Loops, conditionals, variables and comparisons.
+
+4. Name Formatter
+This tool displays a name in uppercase, lowercase and title case.
+Concepts: Strings, variables and f-strings.
+
+MENU TEXT
+
+===================================
+WELCOME TO MY PERSONAL MINI-TOOLKIT
+===================================
+1. Simple Calculator
+2. To-Do List
+3. Number Guessing Game
+4. Name Formatter
+5. Quit
+
+Enter your choice:
